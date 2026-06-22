@@ -1,0 +1,9 @@
+node_modules/
+dist/
+out-tsc/
+coverage/
+.DS_Store
+.env
+.env.*
+.vscode/
+.idea/
